@@ -1,6 +1,6 @@
 # Vanilla JS Projects :
 
-## Enroll In The Course:
+## Enroll In The Course :
 
 [My Javascript Course](https://www.udemy.com/course/javascript-tutorial-for-beginners-w/?referralCode=DD9FA6C0D976918D3E1C)
 
@@ -29,7 +29,6 @@ Find the Content Useful? [You can always buy me a coffee](https://www.buymeacoff
 15. Slider
 
 ## Course Exclusive :
-
 16. Counters (OOP)
 17. Gallery (OOP)
 18. Numbers

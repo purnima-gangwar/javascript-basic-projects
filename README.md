@@ -1,4 +1,4 @@
-# Vanilla JS Projects :
+# Vanilla JS Project
 
 ## Enroll In The Course :
 
